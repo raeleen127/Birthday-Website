@@ -19,30 +19,30 @@
 window.BDAY_CONFIG = {
 
   /* ---------- 1. Who it's for --------------------------------------------- */
-  name: "Baabyy",        // her name, the way you'd write it in a sentence
-  nickname: "Baby",      // what you call her. "" = use her name instead
-  lights: "",            // what the sign spells at the big moment.
-                         // "" = her name. Up to 20 letters; spaces allowed.
+  name: "kokooow",        // his name, the way you'd write it in a sentence
+  nickname: "koko",      // what you call him. "" = use his name instead
+  lights: "MAAF TELAT KO",            // what the sign spells at the big moment.
+                         // "" = his name. Up to 20 letters; spaces allowed.
                          // Examples: "BAABYY", "HBD BABY". Two words can wrap to two lines.
-  portrait: "assets/images/person.png",   // her picture for the "Starring" slide. "" = none
+  portrait: "assets/images/Salinan DSC00935.jpg",   // her picture for the "Starring" slide. "" = none
 
   /* ---------- 2. Who it's from -------------------------------------------- */
-  from: "",              // your name. "" = your name is never shown anywhere
-  replyLink: "",         // optional: a link she can tap at the very end to message you,
+  from: "anyak",              // your name. "" = your name is never shown anywhere
+  replyLink: "buka terakhir yaa, https://ibb.co.com/7NQwJ2NR",         // optional: a link she can tap at the very end to message you,
                          // e.g. "https://wa.me/6281234567890". "" = no button
 
   /* ---------- 3. Dates and clocks ----------------------------------------- */
-  birthdayDate: "",      // optional, written "YYYY-MM-DD", e.g. "2026-12-01".
+  birthdayDate: "2006-08-20",      // optional, written "YYYY-MM-DD", e.g. "2026-12-01".
                          // Before midnight of that day the page stays locked and shows
                          // a countdown. "" = never locked.
                          // Testing? Open index.html?preview to skip the lock.
-  locale: "en-US",       // how dates are written: "en-US", "en-GB", "id-ID", ...
-  clock: "12h",          // "12h" shows 12:03 AM, "24h" shows 00:03
+  locale: "id-ID",       // how dates are written: "en-US", "en-GB", "id-ID", ...
+  clock: "24h",          // "12h" shows 12:03 AM, "24h" shows 00:03
 
   /* ---------- 4. The cake -------------------------------------------------- */
-  age: null,             // optional. A number like 24 puts number candles "2" and "4"
+  age: "2" and "0",             // optional. A number like 24 puts number candles "2" and "4"
                          // on the cake. null = plain candles instead
-  candles: 5,            // how many plain candles when age is null (1 to 9)
+  candles: 0,            // how many plain candles when age is null (1 to 9)
 
   /* ---------- 5. Photos (1 to 12, any shape) ------------------------------- */
   // Every photo is shown whole, never cropped. "caption" is optional: "" = none.
@@ -51,8 +51,8 @@ window.BDAY_CONFIG = {
   // example line below, remove the // in front of it and change the file name.
   // To remove a photo, delete its line.
   photos: [
-    { src: "assets/images/photo1.jpg", caption: "" },
-    { src: "assets/images/photo2.jpg", caption: "" },
+    { src: "assets/images/Salinan DSC00933.jpg", caption: "ini lucu" },
+    { src: "assets/images/Salinan DSC00906.jpg", caption: "ini bagus anjaaay" },
     // { src: "assets/images/photo3.jpg", caption: "" },
   ],
 
@@ -75,67 +75,56 @@ window.BDAY_CONFIG = {
   // No empty lines at all? Then the lines are grouped into cards of about 3.
   // Every word is shown exactly as you type it.
   message: `
-Today is...
-as beautiful as other days
+Hi koko!
+i'm so sorry cuz i'm very very late 
 
-but you realize
-another year has gone
-in a blink of the eyes
+at first i lost the 4k word
+n then busy
+uts, busy, uas
 
-however
-Do you know..?
-today is just special
-so special to you
+and now here we are!
+even tho it's kina hard
+like, idk how this actually works
+i dont even know wtf is this
 
-that's why
-Let's make it...
-the best celebration ever
+but i still want to celebrate it
+even tho i'm so late 
+but happy birthday, koko
 
-and let me share...
-a piece of happiness to you
-I made all this...
-as a birthday present to you
+i wish you all the best
+good future
+good friend
+good grade
 
-I'm glad we met on zzz
-thanks for the friendship we made
-thanks for everything
+i hope u get all the good things
+every path u choose
+don't you ever regret it, ya?
 
-I wish you all the best
-May your life be at ease
+tp i hope we never be apart jg
+also, may your life be at ease
 May all your wishes come true
 
-Remember
-your ambitions
-you live as a free bird...
-flying in the blue sky
+this is like short speech
+but still,
+i put my heart onto it
+so jgn marah yh ak telat,,,
 
-Now things are different...
-real story of your life
-is just about to begin
-indeed..
+it's like small present tho
+i still want to give you real ones
+just tell me what u want
+and no terserah, no ovp
 
-but...
-don't worry
-
-because...
-God has your back
-
-and
+lastly, i hope that
 this year will be better
-and I hope
-you'll find...
+and 
+you'll also find
 happiness along the way
 
-keep your spirit up
-enjoy every single moment...
-that you experience today
-
 fill it with your most beautiful smile
-and make it the best memory..
+and make it the best memory
 
-lastly...
 I'd like to wish you one more time
-a very happy birthday babyy ❤️
+a very happy birthday koko ❤️
 `,
 
   /* ---------- 8. Analytics (optional) -------------------------------------- */
@@ -148,7 +137,7 @@ a very happy birthday babyy ❤️
   // A line that uses {from} is simply not shown while "from" (part 2) is "".
   ui: {
     meta: {
-      title: "Happy birthday, {name}"                     // the browser tab
+      title: "Happy birthday, {koko}"                     // the browser tab
     },
     chrome: {                                             // the thin bar at the top
       slate: "Scene {n} of {total}",
@@ -158,7 +147,7 @@ a very happy birthday babyy ❤️
     },
     countdown: {                                          // only if birthdayDate is in the future
       slug: "INT. A DARK ROOM — NOT YET",
-      lead: "Not yet, {nickname}.",
+      lead: "Not yet, {ko}.",
       line: "This room opens at midnight on your birthday.",
       oneDay: "{n} DAY",                                  // shown before the clock: 1 DAY 03:14:09
       manyDays: "{n} DAYS",                               // 2 DAYS 03:14:09
