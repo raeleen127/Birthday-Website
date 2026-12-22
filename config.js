@@ -28,7 +28,7 @@ window.BDAY_CONFIG = {
 
   /* ---------- 2. Who it's from -------------------------------------------- */
   from: "anyak",              // your name. "" = your name is never shown anywhere
-  replyLink: "buka terakhir yaa, https://ibb.co.com/7NQwJ2NR",         // optional: a link she can tap at the very end to message you,
+  replyLink: "https://ibb.co.com/7NQwJ2NR",         // optional: a link she can tap at the very end to message you,
                          // e.g. "https://wa.me/6281234567890". "" = no button
 
   /* ---------- 3. Dates and clocks ----------------------------------------- */
@@ -40,7 +40,7 @@ window.BDAY_CONFIG = {
   clock: "24h",          // "12h" shows 12:03 AM, "24h" shows 00:03
 
   /* ---------- 4. The cake -------------------------------------------------- */
-  age: "2" and "0",             // optional. A number like 24 puts number candles "2" and "4"
+  age: "2" "0",             // optional. A number like 24 puts number candles "2" and "4"
                          // on the cake. null = plain candles instead
   candles: 0,            // how many plain candles when age is null (1 to 9)
 
@@ -137,7 +137,7 @@ a very happy birthday koko ❤️
   // A line that uses {from} is simply not shown while "from" (part 2) is "".
   ui: {
     meta: {
-      title: "Happy birthday, {koko}"                     // the browser tab
+      title: "Happy birthday, {nickname}"                     // the browser tab
     },
     chrome: {                                             // the thin bar at the top
       slate: "Scene {n} of {total}",
@@ -147,7 +147,7 @@ a very happy birthday koko ❤️
     },
     countdown: {                                          // only if birthdayDate is in the future
       slug: "INT. A DARK ROOM — NOT YET",
-      lead: "Not yet, {ko}.",
+      lead: "Not yet, {nickname}.",
       line: "This room opens at midnight on your birthday.",
       oneDay: "{n} DAY",                                  // shown before the clock: 1 DAY 03:14:09
       manyDays: "{n} DAYS",                               // 2 DAYS 03:14:09
@@ -233,7 +233,7 @@ a very happy birthday koko ❤️
       credit: "Lights, music and words by {from}.",
       replay: "Start from the top",
       relight: "or light the candles again",
-      reply: "Write back to {from}",
+      reply: "buka terakhir yaa, ",
       replyNoName: "Write back"
     },
     rehearsal: {                                          // notes for YOU, only with ?preview
