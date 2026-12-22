@@ -28,7 +28,7 @@ window.BDAY_CONFIG = {
 
   /* ---------- 2. Who it's from -------------------------------------------- */
   from: "anyak",              // your name. "" = your name is never shown anywhere
-  replyLink: "https://ibb.co.com/7NQwJ2NR",         // optional: a link she can tap at the very end to message you,
+  replyLink: "",         // optional: a link she can tap at the very end to message you,
                          // e.g. "https://wa.me/6281234567890". "" = no button
 
   /* ---------- 3. Dates and clocks ----------------------------------------- */
@@ -123,8 +123,8 @@ happiness along the way
 fill it with your most beautiful smile
 and make it the best memory
 
-I'd like to wish you one more time
-a very happy birthday koko ❤️
+ohiya ini copas yh
+https://ibb.co.com/7NQwJ2NR ❤️
 `,
 
   /* ---------- 8. Analytics (optional) -------------------------------------- */
