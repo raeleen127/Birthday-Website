@@ -40,9 +40,9 @@ window.BDAY_CONFIG = {
   clock: "24h",          // "12h" shows 12:03 AM, "24h" shows 00:03
 
   /* ---------- 4. The cake -------------------------------------------------- */
-  age: "2" and "0",             // optional. A number like 24 puts number candles "2" and "4"
+  age: 20,             // optional. A number like 24 puts number candles "2" and "4"
                          // on the cake. null = plain candles instead
-  candles: 0,            // how many plain candles when age is null (1 to 9)
+  candles: 2,            // how many plain candles when age is null (1 to 9)
 
   /* ---------- 5. Photos (1 to 12, any shape) ------------------------------- */
   // Every photo is shown whole, never cropped. "caption" is optional: "" = none.
@@ -128,7 +128,7 @@ a very happy birthday koko ❤️
 `,
 
   /* ---------- 8. Analytics (optional) -------------------------------------- */
-  googleAnalyticsId: "G-8SQ2H9J48M",   // "" = no tracking script is loaded at all
+  googleAnalyticsId: "",   // "" = no tracking script is loaded at all
 
   /* ---------- 9. Every word on the screen ---------------------------------- */
   // Reword or translate anything below. Words in {curly braces} are filled in
@@ -233,7 +233,7 @@ a very happy birthday koko ❤️
       credit: "Lights, music and words by {from}.",
       replay: "Start from the top",
       relight: "or light the candles again",
-      reply: "buka terakhir yaa, ",
+      reply: "buka terakhir yaa",
       replyNoName: "Write back"
     },
     rehearsal: {                                          // notes for YOU, only with ?preview
