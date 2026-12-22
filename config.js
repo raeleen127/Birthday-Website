@@ -40,7 +40,7 @@ window.BDAY_CONFIG = {
   clock: "24h",          // "12h" shows 12:03 AM, "24h" shows 00:03
 
   /* ---------- 4. The cake -------------------------------------------------- */
-  age: "2" "0",             // optional. A number like 24 puts number candles "2" and "4"
+  age: "2" and "0",             // optional. A number like 24 puts number candles "2" and "4"
                          // on the cake. null = plain candles instead
   candles: 0,            // how many plain candles when age is null (1 to 9)
 
